@@ -1,0 +1,20 @@
+{
+  "name": "rock",
+  "version": "1.0.0",
+  "description": "basic app to deploy",
+  "keywords": [
+    "node",
+    "rock"
+  ],
+  "license": "ISC",
+  "author": "Shiv Raj Singh",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
